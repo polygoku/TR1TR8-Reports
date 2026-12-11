@@ -1,6 +1,6 @@
 # NYC TR1 and TR8 Inspection Report Workflow
 
-Revision date: 2026-08-14
+Revision date: 2026-12-11
 
 ## 1. Purpose and controlling rule
 
@@ -13,6 +13,7 @@ The approved construction documents and the code/rule edition governing the DOB 
 Before using any checklist:
 
 - Record the DOB job number, filing system (BIS or DOB NOW), job/work type, approval date, permit number/status, applicable Building Code, applicable NYCECC, and energy compliance path.
+- Confirm the Building Code edition from the current approved filing and relevant PAAs. A public DOB export field such as `review_building_code` can corroborate the filing's vintage, but does not establish project-specific acceptance criteria. A dual-edition category label is not a code determination. Record the verification source and date; if unreconciled, label criteria as references only and do not determine conformance.
 - Export or print the job's actual TR1/TR8 requirements from DOB NOW/BIS, including every PAA. Build the inspection matrix from that list, not from a blank historic form.
 - The user-supplied `tr1_2008.pdf` is an old form for jobs filed before December 31, 2014. The current DOB forms page labels it "OLD." The August 2016 TR1 paper form is the later BIS form; DOB NOW displays current categories electronically.
 - The user-supplied September 2016 TR8 is for 2016-code jobs. The May 2020 TR8 is the published form for 2020 NYCECC jobs.
@@ -45,6 +46,7 @@ JOBNO_ADDRESS/
   04_PHOTOS/      original date-stamped photographs
   05_TESTS/       laboratory and field test records
   06_DEFICIENCIES/open/ and /closed/
+  06_DEFICIENCIES/internal/  controlled unresolved verification register
   07_CLOSEOUT/    final matrices, TR1/TR8/EN2, final report
 ```
 
@@ -89,6 +91,7 @@ Output: complete field notes and evidence set.
 - [ ] Report an uncorrected condition hazardous to life, safety, or health immediately to DOB.
 - [ ] Do not use "appears acceptable" or a general "cursory review" disclaimer to dilute a required certification. State the inspected extent and evidence instead.
 - [ ] Issue one report for the visit using the template in this repository. Each finding must say what was observed, where, the acceptance basis, evidence, and disposition.
+- [ ] Use the professional report and evidence protocol below. Keep a separate internal verification register; do not omit material limits or required discrepancy/hazard reporting from the report.
 - [ ] Never write that a substitution "conforms" merely because its performance value is equal or better. If material, assembly, location, or design intent differs, log a discrepancy and obtain an approved revision/PAA or written RDP resolution permitted by code before closeout.
 
 Output: signed/sealed report as required, distribution record, and updated matrix.
@@ -132,6 +135,15 @@ Source: [DOB Progress Inspections page](https://www.nyc.gov/site/buildings/codes
 - Clear certification/status statement and signature/seal where required.
 
 BB 2025-003 specifically calls for time, date, subject, a detailed assembly/equipment/test description, the verified drawing detail/specification, and date-stamped photo documentation of each unique TR8 condition.
+
+### Issued report and evidence protocol
+
+1. **Build the criteria matrix before disposition.** For each exact filed category, record the code edition and subsection, the incorporated standard edition and clause governing the item, NYC modifications when applicable, and the approved drawing/detail/specification or listed assembly, including approved revision and PAA. Set a discrete acceptance condition or identify the information needed to establish it. Do not apply the newest publisher edition by default.
+2. **Make the observation narrow and traceable.** Give each finding a stable ID; give photographs and records their own IDs. Link the location, visible or measured condition, criterion, proof, and disposition. If the photo shows one checkable element, state the positive observation and its extent. Record date/clock evidence accurately: distinguish capture metadata, image overlay, sender date, and unverified time. Use measured values only when supported. Where there is no exact location, identify the visible landmark, note that the floor/grid is unverified, and do not assert field coverage.
+3. **Separate evidence class from conclusion.** Use `PHOTO-OBSERVED` for a specific visible feature substantiated by an image, not for code-wide conformance. Use `CONFORMS` only when the approved criterion and actual inspection/test requirements are verified. An apparent issue is a verification item until substantiated. Use `NOT OBSERVED` for unverified work or required tests not observed; do not convert administrative portal status to either a field observation or test result. A photo review remains a photo review.
+4. **Keep follow-up separate.** Use the [internal verification register](../templates/INTERNAL-FOLLOW-UP-REGISTER.csv) for missing plans/records, unresolved observations, owners, due dates, and closing evidence. It does not remove the requirement to state material reliance limits, actual discrepancies, safety conditions, or statutory notices in the report. When evidence arrives, re-evaluate and document closure; issue a new revision rather than changing previous issue records.
+5. **Use professional issue controls.** Use [Flushing Engineering Service Company’s Word template](../templates/FLUSHING-INSPECTION-REPORT.docx): cover with preparer/date and issue control, Table of Contents, List of Figures, List of Tables, continuous folios, numbered sources, and appendices. Update Word fields and verify exported PDF pagination and links; check that no placeholders remain. Keep originals in the controlled job record. The licensed professional must approve, sign/seal when required, and authorize distribution/filing; preparer credit is not certification.
+6. **Maintain independent format and code sources.** The [NYCEDC Inspection Guidelines Manual, §6.2](https://edc.nyc/sites/default/files/2019-10/NYCEDC-WFMMS-Inspection-Guidelines-Manual.pdf#page=134) is a structure benchmark (section/page indexing and figure/table registers). The [Philadelphia Special Inspection Daily Report, Exhibit A](https://business.phila.gov/media/ExhibitA_Special-Inspection-Daily-Report.pdf#page=1) is a format example for locations, tests, and corrections. Neither determines New York City code applicability. Refer separately to NYC DOB’s [special inspection report documentation guidance](https://www.nyc.gov/assets/buildings/pdf/chapter_17_special_inspections.pdf#page=59), the controlling code/rule, and approved job documents.
 
 ## 6. TR1 critical-item field checklist
 
@@ -326,7 +338,8 @@ Strengthen future reports as follows:
 - [ ] Agency/inspector qualified for every certified category; ownership/conflict rules satisfied.
 - [ ] Every required TR1/TR8 item appears in the matrix; no silent omissions.
 - [ ] Required sampling/frequency and each unit type are documented.
-- [ ] Every finding identifies location, criterion, result, and evidence.
+- [ ] Every finding identifies location, exact criterion, result, and traceable evidence. PHOTO-OBSERVED findings cannot imply category-wide conformance.
+- [ ] Separate case-specific follow-up register updated; all material limitations remain in the formal report. Cover, contents, figure/table lists, page numbers and references match the final export.
 - [ ] No report certifies unobserved, concealed, delivered-only, or contractor-reported work as installed.
 - [ ] All substitutions/deviations have approved resolution and, when required, reinspection.
 - [ ] All discrepancies are closed or explicitly included in an allowed partial/exception report.

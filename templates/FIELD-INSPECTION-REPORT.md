@@ -1,95 +1,71 @@
-# Field Inspection Report
+# Flushing Engineering Service Company: field inspection report
 
-> Replace all bracketed fields. Delete guidance text before issue. Never certify an item that was not observed or supported by the required test/evidence.
+Use the editable [Word report template](FLUSHING-INSPECTION-REPORT.docx) for issue. This outline is the report-content checklist. Duplicate the blank template in the controlled job folder; do not commit project reports, photos, personal contacts, or signed/sealed documents to this repository.
 
-## Document control
+## Cover and navigation
+
+- Report title, exact TR1/TR8 scope, project address, and owner or authorized recipient.
+- Company: **Flushing Engineering Service Company**. Prepared by: **Ky Fu, P.E.** (preparer credit, not an attestation or seal). Confirm responsible inspector and supervising professional for each issued report.
+- Issue date, report number, revision, DOB job and permit, issue status, and signature/seal only when appropriate after personal review.
+- Insert Table of Contents, List of Figures, and List of Tables using native headings/captions. Update all three and page numbers after the final edit; verify every cross-reference in the issue PDF.
+
+## 1. Executive summary
+
+State the purpose, record type (field report, witnessed test, or desktop/photo review), inspection scope, evidence-supported conclusion, and material limitations. Do not present a photo review as a field visit or one visible condition as category-wide conformance.
+
+## 2. Project and inspection record
 
 | Field | Entry |
 |---|---|
-| Report number / revision | [JOBNO_YYYY-MM-DD_CATEGORY_VISIT##_REV] |
-| Status | [Draft / Issued / Revised / Final] |
-| Inspection date and time | [YYYY-MM-DD, start-end] |
-| Report issue date | [YYYY-MM-DD] |
-| Prepared by | [Name, title, license/certification] |
-| Reviewed by | [Name, PE/RA, license] |
-| Agency / SIA number | [Agency / number] |
+| Filing and location | Address/borough/ZIP, BBL/BIN, DOB job and permit, work type, areas/floors, actual filed categories |
+| Inspection or review date | Actual visit/test date and start/end times; for photo review, date of review and no field visit as applicable |
+| Inspection personnel | SIA number, responsible inspector, license/certification where appropriate, supervision, and attendees |
+| Notice and conditions | Written inspection notice date, sender, method; site/weather only if material |
+| Extent and exclusions | Installed population, sample selected by inspector, location/coverage, required timing/frequency, exclusions and concealed/inaccessible work |
+| Revision control | Current and superseded report IDs, exact change, distribution, and approval status |
 
-## Project and inspection information
+## 3. Applicable standards and acceptance criteria
 
-| Field | Entry |
-|---|---|
-| Project address | [Address, borough, ZIP] |
-| Block / lot / BIN | [BBL / BIN] |
-| DOB job / permit | [Job / permit] |
-| Work type / floors | [Work type / locations] |
-| Governing code editions | [Building Code / NYCECC] |
-| Energy path, if TR8 | [Residential ECC / Commercial ECC / NYC ASHRAE 90.1] |
-| Filed inspection category | [Exact TR1/TR8 label and table ID] |
-| Written notice received | [Date, sender, method] |
-| Persons present | [Names / roles / companies] |
-| Site/weather conditions | [Only conditions material to inspection] |
-
-## Approved documents and acceptance criteria
-
-| Document | Number / title | Revision / DOB approval date | Relevant sheet, detail, or section |
+| Criterion | Filed item | Controlling requirement | Acceptance condition |
 |---|---|---|---|
-| Approved drawing | [ ] | [ ] | [ ] |
-| Specification | [ ] | [ ] | [ ] |
-| Accepted shop drawing/submittal | [ ] | [ ] | [ ] |
-| Evaluation report/bulletin/test plan | [ ] | [ ] | [ ] |
+| C-01 | Exact filed TR1/TR8 category | Applicable Building/Energy Code edition and subsection; incorporated standard edition, NYC amendment and clause; approved sheet/detail/spec/listing and approved revision/PAA | Observable or testable requirement, limit or condition |
 
-## Scope, population, and sample
+Record where the applicable edition was verified. A public DOB filing export field such as `review_building_code` can corroborate the filing's code vintage; the current approved filing and relevant PAAs control project-specific requirements. Dual-edition labels are not an edition determination. If any criterion is not established, do not treat a conditional reference as governing. Document the limit and track its resolution separately.
 
-Task performed: [Concise description of the required inspection/test.]
+## 4. Findings and disposition
 
-Work population available: [Quantity, unit types, floors/areas, and stage.]
-
-Sample selected by inspector: [Quantity and exact locations. Explain compliance with the required frequency, including TR8 15% and one-of-each-unit-type rule when applicable.]
-
-Not inspected/exclusions: [Concealed, inaccessible, not ready, outside permit scope, or none. State required follow-up.]
-
-## Findings
-
-| ID | Location | Observed/measured condition | Acceptance criterion | Evidence | Result |
-|---|---|---|---|---|---|
-| F-01 | [Floor/grid/room/assembly] | [Material, dimension, spacing, label, workmanship, test] | [Drawing/detail/spec/code] | [Photos/tests] | [CONFORMS / OPEN DISCREPANCY / CORRECTED / NOT READY / NOT OBSERVED] |
-
-## Discrepancies and disposition
-
-| ID | Finding / risk | Notified (who/when/how) | Required correction or approved resolution | Due / reinspection | Status / closing evidence |
-|---|---|---|---|---|---|
-| D-01 | [ ] | [ ] | [ ] | [ ] | [OPEN / CLOSED, evidence] |
-
-Hazardous condition requiring immediate DOB notice: [No / Yes - describe notice and reference.]
-
-## Photo log
-
-| Photo | Original timestamp | Location / direction | Subject and observed condition | Key-map mark |
+| Finding | Location and population | Evidence and observed condition | Criterion | Result and extent |
 |---|---|---|---|---|
-| P-01 | [YYYY-MM-DD HH:MM] | [ ] | [ ] | [ ] |
+| F-01 | Floor/grid/room/assembly or unverified location with visible landmark | P-01/A-01 plus objective visible/measured condition; identify what the source proves | C-01 and exact measurable/visible comparison | PHOTO-OBSERVED, CONFORMS, OPEN DISCREPANCY, CORRECTED DURING VISIT, NOT READY, or NOT OBSERVED |
 
-Insert annotated copies below; retain the unedited originals in the job file.
+- **PHOTO-OBSERVED** identifies an objective feature visible in the recorded image. Explain why it supports a discrete criterion only when the criterion is actually demonstrable from the image and the applicable location/condition is traceable. Neither the label nor a good-looking installation establishes category conformance.
+- **CONFORMS** is limited to verified conditions under governing acceptance criteria and verified inspection/testing requirements. Quantify the verified extent. Do not imply that photos replace required site observation or witness testing absent an applicable DOB-approved method.
+- **OPEN DISCREPANCY** requires substantiated evidence of a departure; unconfirmed concerns belong in the separate register, with material reliance limits stated in the report. Required notices, actual discrepancies, and known hazards may not be omitted just because an internal register exists.
 
-## Tests and attachments
+## 5. Tests and supporting records
 
-| Attachment | Description | Date / issuer | Finding IDs supported |
+| Record | Date/issuer | Method, location, and scope | Finding supported / disposition |
 |---|---|---|---|
-| A-01 | [Product label/data, test report, plan excerpt, key map, RDP resolution] | [ ] | [ ] |
+| A-01 | Date/issuer | Contractor certificate, signed test results, approved drawing extract or traceable record; identify witness and actual result where relevant | F-01; limit any inference to this record |
 
-## Inspection disposition
+List where evidence is not available rather than supplying a value or date by assumption. Distinguish DOB administrative status from field/test evidence and from permit or job closeout.
 
-[Choose one and delete the others.]
+## 6. Conclusion and issue control
 
-- The work identified as `CONFORMS` above was observed at the stated locations and stage and conforms to the cited approved construction documents and applicable inspection criteria.
-- The inspection is incomplete. Work identified as `OPEN DISCREPANCY`, `NOT READY`, or `NOT OBSERVED` is not certified and requires the action/reinspection stated above.
-- This report supersedes Report [number] only for [state exact correction]. The prior report remains part of the record.
+Identify what was verifiably observed, what was not verified, and any required notified discrepancy disposition. Use a direct conclusion tied to the stated scope; no blanket compliance statement or signature/seal on an unresolved evidence draft. The licensed professional reviews the final report, approves its scope and conclusions, and personally controls any signature, seal, and filing. Record distribution and actual issue date only when they occurred.
 
-Inspector signature: ____________________  Date: __________
+## 7. References
 
-Supervising PE/RA signature and seal, when required: ____________________  Date: __________
+Number the controlling filing/approved documents, codes and referenced standards. Record authority, edition or approved revision/date, section, sheet/detail, and stable URL or controlled project locator. Cite the exact reference in each finding; include national standard editions as adopted/amended, not simply the latest publisher edition.
 
-## Distribution
+## Appendix A. Figure and photo record
 
-| Recipient | Role | Sent date / method |
-|---|---|---|
-| [ ] | [Owner / RDP / contractor / superintendent / DOB] | [ ] |
+| ID | Original timestamp/source | Location/direction/key map | Visible subject | Finding |
+|---|---|---|---|---|
+| P-01 | Filename and embedded time or overlay; if absent, not verified | Exact location and direction, or known landmark with gap | Objective caption; add an annotation only to working copies | F-01 |
+
+Use numbered Word `Figure` captions. Preserve original image bytes separately and keep a reliable mapping to the annotated copy.
+
+## Appendix B. Supporting evidence
+
+Use numbered exhibits and attachment IDs. Include approved plan excerpts, accepted product details, field/test records or an evidence inventory, as applicable. Keep [internal follow-up](INTERNAL-FOLLOW-UP-REGISTER.csv) separate from the issued PDF; do not conceal any documented discrepancy that must be reported.
